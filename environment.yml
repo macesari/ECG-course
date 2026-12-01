@@ -1,0 +1,16 @@
+name: ecg-course
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - seaborn
+  - pip
+  - pip:
+      - neurokit2
+      - wfdb
+      - hrv-analysis
+      - jupyterlab
